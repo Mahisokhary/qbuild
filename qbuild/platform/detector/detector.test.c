@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 
 extern bool test_qbuild_platform_detector_default();
 
