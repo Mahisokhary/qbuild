@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qbuild/qbuild.internal.h>
 
 bool test_qbuild_command_create_destroy() {

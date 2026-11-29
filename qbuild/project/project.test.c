@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qbuild/qbuild.h>
 #include <string.h>
 
