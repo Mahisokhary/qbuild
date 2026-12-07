@@ -12,12 +12,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           submodules: recursive
 
       - name: Gheckout qson
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: qgdev-ir/qson
           path: qson
@@ -28,7 +28,7 @@ jobs:
         working-directory: qson
 
       - name: Gheckout qstruct
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: qgdev-ir/qstruct
           path: qstruct
@@ -39,7 +39,7 @@ jobs:
         working-directory: qstruct
 
       - name: Gheckout qolman
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: qgdev-ir/qolman
           path: qolman
