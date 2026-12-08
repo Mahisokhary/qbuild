@@ -1,5 +1,5 @@
 *	@qgdev-ir/owner
 
-*.c	@qgdev-ir/qbuild-c-reviewers
-*.h	@qgdev-ir/qbuild-c-reviewers
+*.c	@qgdev-ir/c-reviewers
+*.h	@qgdev-ir/c-reviewers
 
